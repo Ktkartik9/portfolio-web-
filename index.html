@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kartik | Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body class="page-transition">
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <a href="index.html" class="logo">K<span>.</span></a>
+                <div class="nav-socials">
+                    <a href="https://www.linkedin.com/in/kartik-kurmi-509b89390/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://github.com/Ktkartik9" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://leetcode.com/u/kartikkurmi09/" target="_blank" aria-label="LeetCode"><i class="fa-solid fa-code"></i></a>
+                </div>
+            </div>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="skills.html" class="nav-link">Skills</a>
+                <a href="projects.html" class="nav-link">Projects</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+            </div>
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Menu">
+                <i class="fa-solid fa-bars-staggered"></i>
+            </button>
+        </div>
+    </nav>
+
+    <div class="mobile-menu" id="mobile-menu">
+        <button class="close-menu" id="close-menu"><i class="fa-solid fa-xmark"></i></button>
+        <div class="mobile-nav-items">
+            <a href="index.html" class="mobile-link active">Home</a>
+            <a href="about.html" class="mobile-link">About</a>
+            <a href="skills.html" class="mobile-link">Skills</a>
+            <a href="projects.html" class="mobile-link">Projects</a>
+            <a href="contact.html" class="mobile-link">Contact</a>
+            <button class="theme-toggle-mobile" id="theme-toggle-mobile">
+                <i class="fa-solid fa-moon"></i> Theme
+            </button>
+        </div>
+    </div>
+
+    <main>
+        <header class="hero section fade-in">
+            <div class="hero-content">
+                <div class="badge"> Welcome to my space 💻</div>
+                <h1 class="name">Hi, I'm <span class="gradient-text">Kartik kurmi</span></h1>
+                <h2 class="role">Python Developer || DSA Enthusiast</h2>
+                <p class="tagline">I specialize in building efficient backend systems using Python and solving complex problems with strong Data Structures & Algorithms. I focus on writing clean, scalable code and developing high-performance applications.</p>
+                <div class="hero-buttons">
+                    <a href="projects.html" class="btn btn-primary">
+                        <span>Explore Work</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="contact.html" class="btn btn-secondary">
+                        <span>Get In Touch</span>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <div class="glass-card profile-card">
+                    <div class="card-inner">
+                        <img src="assets/images/profile.jpg" alt="Kartik Profile" class="hero-img">
+                        <div class="floating-badge badge-1"><i class="fa-brands fa-react"></i> Developer</div>
+                        <div class="floating-badge badge-2"><i class="fa-solid fa-palette"></i> Designer</div>
+                    </div>
+                </div>
+            </div>
+        </header>
+    </main>
+
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>

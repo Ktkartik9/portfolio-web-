@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kartik | Projects</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body class="page-transition">
+    <div class="glow-orb orb-1"></div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <a href="index.html" class="logo">K<span>.</span></a>
+                <div class="nav-socials">
+                    <a href="https://www.linkedin.com/in/kartik-kurmi-509b89390/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://github.com/Ktkartik9" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://leetcode.com/u/kartikkurmi09/" target="_blank" aria-label="LeetCode"><i class="fa-solid fa-code"></i></a>
+                </div>
+            </div>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="skills.html" class="nav-link">Skills</a>
+                <a href="projects.html" class="nav-link active">Projects</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <button class="theme-toggle" id="theme-toggle">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+            </div>
+            <button class="mobile-toggle" id="mobile-toggle"><i class="fa-solid fa-bars-staggered"></i></button>
+        </div>
+    </nav>
+
+    <div class="mobile-menu" id="mobile-menu">
+        <button class="close-menu" id="close-menu"><i class="fa-solid fa-xmark"></i></button>
+        <div class="mobile-nav-items">
+            <a href="index.html" class="mobile-link">Home</a>
+            <a href="about.html" class="mobile-link">About</a>
+            <a href="skills.html" class="mobile-link">Skills</a>
+            <a href="projects.html" class="mobile-link active">Projects</a>
+            <a href="contact.html" class="mobile-link">Contact</a>
+            <button class="theme-toggle-mobile" id="theme-toggle-mobile">
+                <i class="fa-solid fa-moon"></i> Theme
+            </button>
+        </div>
+    </div>
+
+    <main>
+        <section class="section fade-in page-content">
+            <div class="section-header">
+                <h1 class="page-title">Featured <span class="gradient-text">Projects</span></h1>
+                <p class="subtitle">My journey of learning, building, and growing as a developer</p>
+            </div>
+
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="assets/images/cafe.png" alt="Café Management System">
+                    </div>
+                    <div class="project-content">
+                        <div class="project-badge">Python</div>
+                        <h3>Café Management System</h3>
+                        <p>A specialized console-based application designed to streamline café operations. Features include dynamic menu management, real-time order processing, and automated receipt generation with precise billing logic.</p>
+                        <div class="tech-pills">
+                            <span>Python Core</span>
+                            <span>File I/O</span>
+                            <span>Logic Optimization</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Ktkartik9" target="_blank" class="btn-github">
+                                <i class="fa-brands fa-github"></i>
+                                <span>View on GitHub</span>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="assets/images/portfolio.png" alt="Personal Portfolio Website">
+                    </div>
+                    <div class="project-content">
+                        <div class="project-badge">Web Development</div>
+                        <h3>Personal Portfolio Website</h3>
+                        <p>A high-performance, responsive portfolio built to showcase professional skills and projects. Utilizes modern design principles with a focus on user experience and seamless navigation across all devices.</p>
+                        <div class="tech-pills">
+                            <span>Tailwind CSS</span>
+                            <span>JavaScript</span>
+                            <span>Responsive Design</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Ktkartik9" target="_blank" class="btn-github">
+                                <i class="fa-brands fa-github"></i>
+                                <span>Source Code</span>
+                            </a>
+                            <a href="#" class="pulse-link">
+                                <span>Live Demo</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="assets/images/weather_app.png" alt="Weather Application">
+                    </div>
+                    <div class="project-content">
+                        <div class="project-badge">API Integration</div>
+                        <h3>Weather Application</h3>
+                        <p>A dynamic weather platform that leverages external APIs to provide real-time atmospheric data. Users can access temperature, humidity, and location-based forecasts through a minimalist, intuitive interface.</p>
+                        <div class="tech-pills">
+                            <span>REST APIs</span>
+                            <span>Vanilla JS</span>
+                            <span>Async Programming</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Ktkartik9" target="_blank" class="btn-github">
+                                <i class="fa-brands fa-github"></i>
+                                <span>Get Code</span>
+                            </a>
+                            <a href="#" class="pulse-link">
+                                <span>Launch App</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>

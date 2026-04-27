@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kartik | About</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body class="page-transition">
+    <div class="glow-orb orb-1"></div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <a href="index.html" class="logo">K<span>.</span></a>
+                <div class="nav-socials">
+                    <a href="https://www.linkedin.com/in/kartik-kurmi-509b89390/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://github.com/Ktkartik9" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://leetcode.com/u/kartikkurmi09/" target="_blank" aria-label="LeetCode"><i class="fa-solid fa-code"></i></a>
+                </div>
+            </div>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link active">About</a>
+                <a href="skills.html" class="nav-link">Skills</a>
+                <a href="projects.html" class="nav-link">Projects</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+            </div>
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Menu">
+                <i class="fa-solid fa-bars-staggered"></i>
+            </button>
+        </div>
+    </nav>
+
+    <div class="mobile-menu" id="mobile-menu">
+        <button class="close-menu" id="close-menu"><i class="fa-solid fa-xmark"></i></button>
+        <div class="mobile-nav-items">
+            <a href="index.html" class="mobile-link">Home</a>
+            <a href="about.html" class="mobile-link active">About</a>
+            <a href="skills.html" class="mobile-link">Skills</a>
+            <a href="projects.html" class="mobile-link">Projects</a>
+            <a href="contact.html" class="mobile-link">Contact</a>
+            <button class="theme-toggle-mobile" id="theme-toggle-mobile">
+                <i class="fa-solid fa-moon"></i> Theme
+            </button>
+        </div>
+    </div>
+
+    <main>
+        <section class="section fade-in page-content">
+            <div class="section-header">
+                <h1 class="page-title">About <span class="gradient-text">Me</span></h1>
+                <p class="subtitle">Passionate about DSA and building scalable systems with Python</p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-image-column" id="about-image-column">
+                    <div class="tilt-card-v glass-card">
+                        <div class="card-inner-v">
+                            <img src="assets/images/desk_setup.jpg" alt="About Me Workspace" loading="lazy">
+                            <div class="card-glow"></div>
+                        </div>
+                    </div>
+                    <div class="tilt-card-v glass-card">
+                        <div class="card-inner-v">
+                            <img src="assets/images/pixel_laptop.jpg" alt="Pixel Art Laptop" loading="lazy">
+                            <div class="card-glow"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-details glass-card">
+                    <h3 class="gradient-text">Who am I?</h3>
+                    <p>Hello! I’m a dedicated developer with a strong foundation in Data Structures & Algorithms and a keen interest in backend development. I enjoy solving challenging problems and writing clean, efficient, and maintainable code. <br><br>
+                        I have hands-on experience with Python, Django, Django REST Framework, and FastAPI, along with a solid understanding of databases like MySQL and MongoDB. I’m also familiar with front-end technologies such as HTML, CSS, JavaScript, and Tailwind CSS, which helps me build complete and user-friendly applications. <br><br>
+                        I actively practice problem-solving on platforms like LeetCode and continuously work on improving my understanding of core computer science concepts like OOP, DBMS, and Operating Systems. <br><br>
+                        I’m passionate about building scalable, high-performance applications and constantly learning new technologies to grow as a developer.</p>
+                    <div class="stats-container">
+                        <div class="stat-box glass-card">
+                            <span class="stat-num">5+</span>
+                            <span class="stat-label">Projects</span>
+                        </div>
+                        <div class="stat-box glass-card">
+                            <span class="stat-num">100%</span>
+                            <span class="stat-label">Dedication</span>
+                        </div>
+                        <div class="stat-box glass-card">
+                            <span class="stat-num">24/7</span>
+                            <span class="stat-label">Coffee</span>
+                        </div>
+                    </div>
+
+                    <a href="contact.html" class="btn btn-primary mt-4">Let's Connect</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
